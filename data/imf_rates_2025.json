@@ -1,0 +1,264 @@
+{
+    "metadata": {
+        "source": "International Monetary Fund (IMF)",
+        "url": "https://www.imf.org/external/np/fin/data/rms_mth.aspx",
+        "date": "19 December 2025",
+        "base_currency": "USD",
+        "description": "Representative Exchange Rates - Currency units per U.S. dollar",
+        "note": "Rates marked with (*) are inverted (U.S. dollars per currency unit)"
+    },
+    "rates": {
+        "USD": {
+            "name": "United States Dollar",
+            "rate": 1.0,
+            "symbol": "$",
+            "country": "United States"
+        },
+        "EUR": {
+            "name": "Euro",
+            "rate": 0.8526,
+            "symbol": "€",
+            "country": "European Union",
+            "note": "Inverted from 1.173100"
+        },
+        "GBP": {
+            "name": "British Pound Sterling",
+            "rate": 0.7477,
+            "symbol": "£",
+            "country": "United Kingdom",
+            "note": "Inverted from 1.337450"
+        },
+        "JPY": {
+            "name": "Japanese Yen",
+            "rate": 155.68,
+            "symbol": "¥",
+            "country": "Japan"
+        },
+        "CNY": {
+            "name": "Chinese Yuan",
+            "rate": 7.0553,
+            "symbol": "¥",
+            "country": "China"
+        },
+        "AUD": {
+            "name": "Australian Dollar",
+            "rate": 0.6661,
+            "symbol": "A$",
+            "country": "Australia",
+            "note": "Inverted from 1.501"
+        },
+        "CAD": {
+            "name": "Canadian Dollar",
+            "rate": 1.3774,
+            "symbol": "C$",
+            "country": "Canada"
+        },
+        "CHF": {
+            "name": "Swiss Franc",
+            "rate": 0.7953,
+            "symbol": "CHF",
+            "country": "Switzerland"
+        },
+        "HKD": {
+            "name": "Hong Kong Dollar",
+            "rate": 7.8,
+            "symbol": "HK$",
+            "country": "Hong Kong"
+        },
+        "SGD": {
+            "name": "Singapore Dollar",
+            "rate": 1.2918,
+            "symbol": "S$",
+            "country": "Singapore"
+        },
+        "SEK": {
+            "name": "Swedish Krona",
+            "rate": 9.2801,
+            "symbol": "kr",
+            "country": "Sweden"
+        },
+        "KRW": {
+            "name": "South Korean Won",
+            "rate": 1469.5,
+            "symbol": "₩",
+            "country": "South Korea"
+        },
+        "NOK": {
+            "name": "Norwegian Krone",
+            "rate": 10.1066,
+            "symbol": "kr",
+            "country": "Norway"
+        },
+        "NZD": {
+            "name": "New Zealand Dollar",
+            "rate": 0.5816,
+            "symbol": "NZ$",
+            "country": "New Zealand",
+            "note": "Inverted from 1.7194"
+        },
+        "INR": {
+            "name": "Indian Rupee",
+            "rate": 90.3883,
+            "symbol": "₹",
+            "country": "India"
+        },
+        "MXN": {
+            "name": "Mexican Peso",
+            "rate": 18.0543,
+            "symbol": "Mex$",
+            "country": "Mexico"
+        },
+        "ZAR": {
+            "name": "South African Rand",
+            "rate": 18.5,
+            "symbol": "R",
+            "country": "South Africa"
+        },
+        "BRL": {
+            "name": "Brazilian Real",
+            "rate": 5.4005,
+            "symbol": "R$",
+            "country": "Brazil"
+        },
+        "RUB": {
+            "name": "Russian Ruble",
+            "rate": 95.0,
+            "symbol": "₽",
+            "country": "Russia"
+        },
+        "IDR": {
+            "name": "Indonesian Rupiah",
+            "rate": 16641.0,
+            "symbol": "Rp",
+            "country": "Indonesia"
+        },
+        "MYR": {
+            "name": "Malaysian Ringgit",
+            "rate": 4.101,
+            "symbol": "RM",
+            "country": "Malaysia"
+        },
+        "PHP": {
+            "name": "Philippine Peso",
+            "rate": 59.097,
+            "symbol": "₱",
+            "country": "Philippines"
+        },
+        "THB": {
+            "name": "Thai Baht",
+            "rate": 31.654,
+            "symbol": "฿",
+            "country": "Thailand"
+        },
+        "VND": {
+            "name": "Vietnamese Dong",
+            "rate": 25350.0,
+            "symbol": "₫",
+            "country": "Vietnam"
+        },
+        "TRY": {
+            "name": "Turkish Lira",
+            "rate": 34.5,
+            "symbol": "₺",
+            "country": "Turkey"
+        },
+        "PLN": {
+            "name": "Polish Zloty",
+            "rate": 3.6027,
+            "symbol": "zł",
+            "country": "Poland"
+        },
+        "DKK": {
+            "name": "Danish Krone",
+            "rate": 6.3676,
+            "symbol": "kr",
+            "country": "Denmark"
+        },
+        "CZK": {
+            "name": "Czech Koruna",
+            "rate": 20.664,
+            "symbol": "Kč",
+            "country": "Czech Republic"
+        },
+        "ILS": {
+            "name": "Israeli New Shekel",
+            "rate": 3.202,
+            "symbol": "₪",
+            "country": "Israel"
+        },
+        "CLP": {
+            "name": "Chilean Peso",
+            "rate": 916.9,
+            "symbol": "CLP$",
+            "country": "Chile"
+        },
+        "ARS": {
+            "name": "Argentine Peso",
+            "rate": 1025.0,
+            "symbol": "AR$",
+            "country": "Argentina"
+        },
+        "SAR": {
+            "name": "Saudi Riyal",
+            "rate": 3.75,
+            "symbol": "﷼",
+            "country": "Saudi Arabia"
+        },
+        "AED": {
+            "name": "UAE Dirham",
+            "rate": 3.6725,
+            "symbol": "د.إ",
+            "country": "United Arab Emirates"
+        },
+        "KWD": {
+            "name": "Kuwaiti Dinar",
+            "rate": 0.3056,
+            "symbol": "د.ك",
+            "country": "Kuwait",
+            "note": "Inverted from 3.2719"
+        },
+        "QAR": {
+            "name": "Qatari Riyal",
+            "rate": 3.64,
+            "symbol": "﷼",
+            "country": "Qatar"
+        },
+        "OMR": {
+            "name": "Omani Rial",
+            "rate": 0.3845,
+            "symbol": "﷼",
+            "country": "Oman",
+            "note": "Inverted from 2.6006"
+        },
+        "EGP": {
+            "name": "Egyptian Pound",
+            "rate": 49.5,
+            "symbol": "£",
+            "country": "Egypt"
+        },
+        "PKR": {
+            "name": "Pakistani Rupee",
+            "rate": 278.5,
+            "symbol": "₨",
+            "country": "Pakistan"
+        },
+        "BDT": {
+            "name": "Bangladeshi Taka",
+            "rate": 120.0,
+            "symbol": "৳",
+            "country": "Bangladesh"
+        },
+        "NGN": {
+            "name": "Nigerian Naira",
+            "rate": 1520.0,
+            "symbol": "₦",
+            "country": "Nigeria"
+        },
+        "KES": {
+            "name": "Kenyan Shilling",
+            "rate": 129.0,
+            "symbol": "KSh",
+            "country": "Kenya"
+        }
+    }
+}

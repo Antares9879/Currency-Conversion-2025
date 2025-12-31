@@ -1,0 +1,17 @@
+# Konversi Mata Uang Dunia 2025 - Requirements
+# Untuk Proyek Algoritma & Pemrograman
+
+# Catatan: tkinter sudah built-in di Python, tidak perlu install
+# Package yang digunakan sudah built-in di Python standard library
+
+# No external packages required!
+# Semua package yang digunakan adalah built-in Python:
+# - tkinter (GUI)
+# - json (Data handling)
+# - datetime (Timestamp)
+# - typing (Type hints)
+
+# Jika menggunakan Python 3.7+, semua package sudah tersedia
+
+# Versi Python yang direkomendasikan:
+# Python >= 3.7
